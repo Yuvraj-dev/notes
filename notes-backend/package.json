@@ -1,0 +1,22 @@
+{
+  "name": "notes-backend",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "This app is used to create notes, update existing notes, delete existing notes, revisit existing notes",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon ./index.js"
+  },
+  "keywords": [
+    "todos",
+    "notes"
+  ],
+  "author": "Yuvraj Singh",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
